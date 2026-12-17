@@ -1,0 +1,15 @@
+{
+  "name": "ara1141-hearing-guide",
+  "version": "1.0.0",
+  "description": "Hearing Guide (Guia de Audição / Guía de Audición): plain-language hearing topics and an educational noise-dose calculator (85 dB(A)/8h, 3 dB exchange). Trilingual EN/PT/ES, zero dependencies, local only.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
